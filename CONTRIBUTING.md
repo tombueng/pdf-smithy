@@ -96,3 +96,13 @@ Rotating the page content with a cm matrix keeps the original image
 bytes intact. Deskewing by re-rendering cost roughly 15% sharpness on
 a 300 dpi scan.
 ```
+
+## License of contributions
+
+A contribution is licensed like the part of the project it changes, as [LICENSING.md](LICENSING.md) describes: the engine under the MIT License, everything else under GPL-3.0-or-later. By submitting it you agree to that.
+
+You keep the copyright to what you wrote; nothing is assigned to the maintainer.
+
+## Sign-off
+
+Please sign off every commit with `git commit -s`. That adds a `Signed-off-by: Your Name <you@example.com>` line and means you agree to the [Developer Certificate of Origin 1.1](https://developercertificate.org/): you wrote the change, or you have the right to submit it under the license above. Say in the pull request where any third-party code or text in it comes from, and under which license.
